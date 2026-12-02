@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Challenges</title>
+</head>
+
+<body>
+
+    <script>
+
+        'use strict';
+
+        // Challenge 1: Calculate Discount
+
+        const calculateDiscount = (price) => {
+            const discount = price * 0.1;
+            return price - discount;
+        }
+
+        console.log(calculateDiscount(1000));
+
+
+        // Challenge 2: Calculate Tax
+
+        const calculateTax = (price) => {
+            const tax = price * 0.14;
+            return price + tax;
+        }
+
+        console.log(calculateTax(500));
+
+
+        // Challenge 3: Calculate Average
+
+        const calculateAverage = (a, b, c) => {
+            const sum = a + b + c;
+            return sum / 3;
+        }
+
+        console.log(calculateAverage(80, 90, 100));
+
+
+        // Challenge 4: Convert Minutes to Hours
+
+    
+
+
+        // Challenge 5: Calculate Employee Salary
+
+        const calculateSalary = (basicSalary) => {
+            const bonus = basicSalary * 0.15;
+            const deductions = basicSalary * 0.05;
+            return basicSalary + bonus - deductions;
+        }
+
+        console.log(calculateSalary(10000));
+
+
+        // Challenge 6: Calculate Rectangle Perimeter
+
+        const calculatePerimeter = (w, h) => {
+            const totalWidth = w * 2;
+            const totalHeight = h * 2;
+            return totalWidth + totalHeight;
+        }
+
+        console.log(calculatePerimeter(10, 5));
+
+
+        // Challenge 7: Format Full Name
+
+        const formatFullName = (first, last) => {
+            const firstTrimmed = first.trim();
+            const lastTrimmed = last.trim();
+            return firstTrimmed.toUpperCase() + " " + lastTrimmed.toUpperCase();
+        }
+
+        console.log(formatFullName(" maram ", "  ahmed  "));
+
+
+        // Challenge 8: Convert Temperature
+
+        const convertTemperature = (celsius) => {
+            const multiplied = celsius * 9;
+            const divided = multiplied / 5;
+            return divided + 32;
+        }
+
+        console.log(convertTemperature(25));
+
+
+        // Challenge 9: Generate Product Code
+
+        const generateProductCode = (name, id) => {
+            const code = name.trim().toUpperCase().replaceAll(" ", "-");
+            return code + "-" + id;
+        }
+
+        console.log(generateProductCode("  gaming mouse  ", 105));
+
+
+    </script>
+
+</body>
+
+</html>
